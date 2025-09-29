@@ -1,0 +1,1 @@
+"""Estratégia Donchian Channel."""

@@ -1,0 +1,1 @@
+"""Schemas para backtests (Pydantic)."""

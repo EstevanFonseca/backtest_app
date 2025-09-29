@@ -1,0 +1,1 @@
+"""Schemas para dados de mercado (Pydantic)."""
